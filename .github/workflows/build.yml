@@ -111,8 +111,8 @@ jobs:
                   applicationId "com.upscwaaj.app"
                   minSdk 24
                   targetSdk 36
-                  versionCode 15
-                  versionName "1.14"
+                  versionCode 16
+                  versionName "1.15"
               }
               signingConfigs {
                   release {
@@ -213,7 +213,6 @@ jobs:
           </manifest>
           EOF
 
-          # Yellow Status Bar Fix applied here: #eab308
           cat << 'EOF' > app/src/main/res/values/styles.xml
           <resources>
               <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
